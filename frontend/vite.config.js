@@ -8,5 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: '/kane-dimsum-stock-management-capstone'
+  base: '/kane-dimsum-capstone-project'
 })
